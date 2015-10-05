@@ -7,3 +7,5 @@ Pick distro from https://docs.docker.com/installation/
 Docker-machine https://docs.docker.com/installation/mac/
 
 ## Windows
+
+https://docs.docker.com/installation/windows/
